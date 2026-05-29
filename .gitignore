@@ -1,0 +1,61 @@
+# ========================================
+# TERRAFORM FILES
+# ========================================
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+.terraform.d/
+
+# ========================================
+# IDE & EDITOR
+# ========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# OS FILES
+# ========================================
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========================================
+# ENVIRONMENT
+# ========================================
+.env
+.env.local
+.env.*.local
+.env.*.secrets
+
+# ========================================
+# LOGS
+# ========================================
+*.log
+logs/
+
+# ========================================
+# TEMPORARY FILES
+# ========================================
+*.tmp
+temp/
+*.temp
+*~
